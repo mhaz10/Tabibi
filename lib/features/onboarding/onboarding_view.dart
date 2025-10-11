@@ -21,7 +21,7 @@ class OnboardingView extends StatelessWidget {
                 SizedBox(height: 30.h),
                 const DocImageAndText(),
                 Padding(
-                  padding: EdgeInsets.symmetric(horizontal: 18.w),
+                  padding: EdgeInsets.symmetric(horizontal: 16.w),
                   child: Column(
                     children: [
                       Text(
