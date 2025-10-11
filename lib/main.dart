@@ -5,6 +5,7 @@ import 'package:tabibi_app/core/route/routes.dart';
 import 'package:tabibi_app/core/theme/app_colors.dart';
 
 void main() {
+
   runApp(const MyApp());
 }
 
