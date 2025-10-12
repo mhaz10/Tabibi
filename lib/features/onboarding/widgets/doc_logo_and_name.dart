@@ -14,7 +14,7 @@ class DocLogoAndName extends StatelessWidget {
       children: [
         SvgPicture.asset(AppIcons.logo),
         SizedBox(width: 10.w),
-        Text('Tabibi', style: AppTextStyle.font24weight700),
+        Text('Tabibi', style: AppTextStyle.font24Bold),
       ],
     );
   }

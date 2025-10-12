@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:tabibi_app/core/theme/font_weight_helper.dart';
 import 'app_colors.dart';
 
 class AppTextStyle {
-  static final TextStyle font24weight700 = TextStyle(
+  static final TextStyle font24Bold = TextStyle(
     fontSize: 24.sp,
-    fontWeight: FontWeight.w700,
+    fontWeight: FontWeightHelper.bold,
     color: AppColors.black,
   );
 
@@ -17,7 +18,7 @@ class AppTextStyle {
 
   static final TextStyle font14Regular = TextStyle(
     fontSize: 14.sp,
-    fontWeight: FontWeight.normal,
+    fontWeight: FontWeightHelper.regular,
     color: AppColors.grey,
   );
 
