@@ -3,6 +3,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:tabibi_app/core/route/routes.dart';
 import 'package:tabibi_app/features/login/ui/login_view.dart';
 import 'package:tabibi_app/features/onboarding/onboarding_view.dart';
+import 'package:tabibi_app/features/signup/logic/signup_cubit.dart';
+import 'package:tabibi_app/features/signup/ui/signup_view.dart';
 
 import '../../features/home/ui/home_view.dart';
 import '../../features/login/logic/login_cubit.dart';
@@ -23,6 +25,13 @@ class AppRouter {
             BlocProvider(
               create: (context) => getIt<LoginCubit>(),
               child: LoginView(),
+            ));
+
+      case Routes.signup:
+        return MaterialPageRoute(builder: (_) =>
+            BlocProvider(
+              create: (context) => getIt<SignupCubit>(),
+              child: SignupView(),
             ));
 
       case Routes.home:

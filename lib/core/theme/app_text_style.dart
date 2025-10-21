@@ -39,4 +39,10 @@ class AppTextStyle {
     fontWeight: FontWeightHelper.medium,
     color: AppColors.white,
   );
+
+  static final TextStyle font16SemiBold = TextStyle(
+    fontSize: 16.sp,
+    fontWeight: FontWeightHelper.semiBold,
+    color: AppColors.white,
+  );
 }

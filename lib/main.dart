@@ -4,7 +4,11 @@ import 'package:tabibi_app/core/route/app_router.dart';
 import 'package:tabibi_app/core/route/routes.dart';
 import 'package:tabibi_app/core/theme/app_colors.dart';
 
+import 'core/di/dependency_injection.dart';
+
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  setupGetIt();
   runApp(const MyApp());
 }
 

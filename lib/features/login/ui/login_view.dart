@@ -5,8 +5,6 @@ import 'package:tabibi_app/core/helpers/spacing.dart';
 import 'package:tabibi_app/core/theme/app_colors.dart';
 import 'package:tabibi_app/core/theme/app_text_style.dart';
 import 'package:tabibi_app/core/widgets/app_text_button.dart';
-import 'package:tabibi_app/core/widgets/app_text_form_field.dart';
-import 'package:tabibi_app/features/login/data/models/login_request_body.dart';
 import 'package:tabibi_app/features/login/logic/login_cubit.dart';
 import 'package:tabibi_app/features/login/ui/widgets/dont_have_account_text.dart';
 import 'package:tabibi_app/features/login/ui/widgets/email_and_password.dart';
@@ -79,12 +77,7 @@ class LoginView extends StatelessWidget {
 
   void ValidateThenDoLogin(BuildContext context) {
     if (context.read<LoginCubit>().formKey.currentState!.validate()) {
-      context.read<LoginCubit>().emitLoginStates(
-        LoginRequestBody(
-          email: context.read<LoginCubit>().emailController.text,
-          password: context.read<LoginCubit>().passwordController.text,
-        )
-      );
+      context.read<LoginCubit>().emitLoginStates();
     }
   }
 }
