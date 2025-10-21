@@ -15,6 +15,8 @@ class AppTextFormField extends StatelessWidget {
     this.isObscureText,
     this.suffixIcon,
     this.backgroundColor,
+    this.controller,
+    this.validator,
   });
 
   final EdgeInsetsGeometry? contentPadding;
@@ -26,10 +28,15 @@ class AppTextFormField extends StatelessWidget {
   final bool? isObscureText;
   final Widget? suffixIcon;
   final Color? backgroundColor;
+  final TextEditingController? controller;
+  final Function(String?)? validator;
+
 
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      controller: controller,
+      validator: (value) => validator!(value),
       decoration: InputDecoration(
         isDense: true,
         contentPadding:
@@ -47,6 +54,20 @@ class AppTextFormField extends StatelessWidget {
               borderSide: BorderSide(color: AppColors.lighterGrey, width: 1.3),
               borderRadius: BorderRadius.circular(16),
             ),
+        errorBorder: OutlineInputBorder(
+          borderSide: const BorderSide(
+            color: Colors.red,
+            width: 1.3,
+          ),
+          borderRadius: BorderRadius.circular(16.0),
+        ),
+        focusedErrorBorder: OutlineInputBorder(
+          borderSide: const BorderSide(
+            color: Colors.red,
+            width: 1.3,
+          ),
+          borderRadius: BorderRadius.circular(16.0),
+        ),
         hintStyle:
             hintStyle ??
             AppTextStyle.font14Regular.copyWith(color: AppColors.lighterGrey),

@@ -12,7 +12,7 @@ class AppTextStyle {
 
   static final TextStyle font32Bold = TextStyle(
     fontSize: 32.sp,
-    fontWeight: FontWeight.bold,
+    fontWeight: FontWeightHelper.bold,
     color: AppColors.blue,
   );
 
@@ -22,9 +22,21 @@ class AppTextStyle {
     color: AppColors.grey,
   );
 
-  static final TextStyle font16semiBold = TextStyle(
+  static final TextStyle font14SemiBold = TextStyle(
+    fontSize: 14.sp,
+    fontWeight: FontWeightHelper.semiBold,
+    color: AppColors.blue,
+  );
+
+  static final TextStyle font15Medium = TextStyle(
+    fontSize: 15.sp,
+    fontWeight: FontWeightHelper.medium,
+    color: AppColors.black,
+  );
+
+  static final TextStyle font16Medium = TextStyle(
     fontSize: 16.sp,
-    fontWeight: FontWeight.w500,
+    fontWeight: FontWeightHelper.medium,
     color: AppColors.white,
   );
 }
