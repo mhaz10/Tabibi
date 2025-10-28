@@ -1,0 +1,18 @@
+default_platform(:android)
+
+platform :android do
+  desc "Lane for Android Firebase App Distribution"
+  lane :firebase_distribution do
+      sh "flutter clean"
+      sh "flutter build apk --release --flavor production --target lib/main_production.dart --no-tree-shake-icons"
+      firebase_app_distribution(
+        app: "1:369561818197:android:fae58acd48dc50396c30dc",
+        firebase_cli_token: "1//03ty13txUji7jCgYIARAAGAMSNwF-L9Ir7K3W5twFKdqWpG9thlslQ2rZTayrSF850rt2pw-FrEKjU64_yonCt7BMxhd50_AaA78",
+        #android_artifact_type: "APK",
+        android_artifact_path: "../build/app/outputs/flutter-apk/app-production-release.apk",
+        release_notes: "our frist release with fastlane !!!!!!!",
+        testers: "mohammedhosny53@gmail.com, emadayad228@gmail.com"
+
+      )
+  end
+end
